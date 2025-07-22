@@ -62,9 +62,6 @@ function App() {
 
     ]}
   ],
-  {
-    basename:"/FreshCart"
-  }
 )
 
   return (
